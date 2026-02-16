@@ -1,0 +1,300 @@
+TRINITY_DN0_c0_g1_i20.p1	P22131	377	376	376	323	85.904	0.0	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	P27131	377	375	373	318	85.255	0.0	RecName: Full=Actin-1; AltName: Full=Actin I; Flags: Precursor
+TRINITY_DN0_c0_g1_i20.p1	P26182	377	376	376	321	85.372	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P30165	377	376	377	328	87.003	0.0	RecName: Full=Actin-2
+TRINITY_DN0_c0_g1_i20.p1	Q9UVZ8	377	376	376	317	84.309	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P14235	377	376	376	316	84.043	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q9P4D1	377	376	376	317	84.309	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q2U7A3	377	375	374	308	82.353	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P53502	377	375	376	320	85.106	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P53476	377	376	376	313	83.245	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P30172	377	357	357	317	88.796	0.0	RecName: Full=Actin-100
+TRINITY_DN0_c0_g1_i20.p1	P02582	377	375	376	317	84.309	0.0	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	P53500	377	377	377	313	83.024	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P26183	377	376	376	312	82.979	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q8I4X0	377	376	376	306	81.383	0.0	RecName: Full=Actin-1; AltName: Full=Actin I
+TRINITY_DN0_c0_g1_i20.p1	A5DQP9	377	360	360	310	86.111	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q7RME1	377	376	376	305	81.117	0.0	RecName: Full=Actin-1; AltName: Full=Actin I
+TRINITY_DN0_c0_g1_i20.p1	P07828	377	380	375	311	82.933	0.0	RecName: Full=Actin-18; AltName: Full=Actin-3-sub 2
+TRINITY_DN0_c0_g1_i20.p1	Q99023	377	376	376	315	83.777	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P23343	377	380	378	319	84.392	0.0	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	P10988	377	376	376	304	80.851	0.0	RecName: Full=Actin-1; AltName: Full=Actin I; Short=pf-actin I
+TRINITY_DN0_c0_g1_i20.p1	P22132	377	375	374	303	81.016	0.0	RecName: Full=Actin-2
+TRINITY_DN0_c0_g1_i20.p1	P02580	377	376	377	319	84.615	0.0	RecName: Full=Actin-3
+TRINITY_DN0_c0_g1_i20.p1	P13363	377	375	374	304	81.283	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q9Y896	377	375	374	301	80.481	0.0	RecName: Full=Actin-2
+TRINITY_DN0_c0_g1_i20.p1	Q8RYC2	377	378	376	298	79.255	0.0	PUTATIVE PSEUDOGENE: RecName: Full=Putative actin-5
+TRINITY_DN0_c0_g1_i20.p1	P53483	377	376	376	312	82.979	0.0	RecName: Full=Actin, alpha anomalous
+TRINITY_DN0_c0_g1_i20.p1	P18602	377	327	327	307	93.884	0.0	RecName: Full=Actin, clone 302
+TRINITY_DN0_c0_g1_i20.p1	Q9NJV4	377	374	373	296	79.357	0.0	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	P02581	377	377	377	305	80.902	0.0	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	P81228	377	336	336	302	89.881	0.0	RecName: Full=Actin-66
+TRINITY_DN0_c0_g1_i20.p1	P93375	377	336	336	304	90.476	0.0	RecName: Full=Actin-104
+TRINITY_DN0_c0_g1_i20.p1	P81229	377	336	336	301	89.583	0.0	RecName: Full=Actin-79
+TRINITY_DN0_c0_g1_i20.p1	P93584	377	336	336	301	89.583	0.0	RecName: Full=Actin-82
+TRINITY_DN0_c0_g1_i20.p1	P93372	377	336	336	300	89.286	0.0	RecName: Full=Actin-66
+TRINITY_DN0_c0_g1_i20.p1	P53491	377	353	357	299	83.754	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q96482	377	336	336	297	88.393	0.0	RecName: Full=Actin-41
+TRINITY_DN0_c0_g1_i20.p1	P30169	377	377	377	301	79.841	0.0	RecName: Full=Actin-75
+TRINITY_DN0_c0_g1_i20.p1	P93371	377	336	336	299	88.988	0.0	RecName: Full=Actin-93
+TRINITY_DN0_c0_g1_i20.p1	Q96484	377	336	336	299	88.988	0.0	RecName: Full=Actin-52
+TRINITY_DN0_c0_g1_i20.p1	Q96483	377	336	336	300	89.286	0.0	RecName: Full=Actin-51
+TRINITY_DN0_c0_g1_i20.p1	P93376	377	336	336	299	88.988	0.0	RecName: Full=Actin-103
+TRINITY_DN0_c0_g1_i20.p1	P27132	377	371	371	294	79.245	0.0	RecName: Full=Actin-2; AltName: Full=Actin II
+TRINITY_DN0_c0_g1_i20.p1	P93374	377	336	336	295	87.798	0.0	RecName: Full=Actin-53
+TRINITY_DN0_c0_g1_i20.p1	Q554S6	377	374	372	297	79.839	0.0	RecName: Full=Actin-17; AltName: Full=Actin-2-sub 2
+TRINITY_DN0_c0_g1_i20.p1	P93587	377	332	336	298	88.690	0.0	RecName: Full=Actin-42
+TRINITY_DN0_c0_g1_i20.p1	P93586	377	336	336	294	87.500	0.0	RecName: Full=Actin-46
+TRINITY_DN0_c0_g1_i20.p1	Q8SWN8	377	375	373	290	77.748	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P93585	377	337	336	294	87.500	0.0	RecName: Full=Actin-65
+TRINITY_DN0_c0_g1_i20.p1	P93373	377	339	339	297	87.611	0.0	RecName: Full=Actin-54
+TRINITY_DN0_c0_g1_i20.p1	Q54HF1	377	377	369	292	79.133	0.0	RecName: Full=Putative actin-24
+TRINITY_DN0_c0_g1_i20.p1	Q8ILW9	377	376	374	282	75.401	0.0	RecName: Full=Actin-2; AltName: Full=Actin II
+TRINITY_DN0_c0_g1_i20.p1	P10993	377	376	376	282	75.000	0.0	RecName: Full=Actin, cytoplasmic; AltName: Full=Actin, micronuclear
+TRINITY_DN0_c0_g1_i20.p1	P14883	377	376	374	282	75.401	0.0	RecName: Full=Actin-2; AltName: Full=Actin II; Short=pf-actin II
+TRINITY_DN0_c0_g1_i20.p1	Q7RPB4	377	376	374	283	75.668	0.0	RecName: Full=Actin-2; AltName: Full=Actin II
+TRINITY_DN0_c0_g1_i20.p1	P10992	377	376	376	280	74.468	0.0	RecName: Full=Actin, macronuclear
+TRINITY_DN0_c0_g1_i20.p1	Q03342	377	309	309	289	93.528	0.0	RecName: Full=Actin-3
+TRINITY_DN0_c0_g1_i20.p1	P30161	377	331	331	286	86.405	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q96481	377	336	336	285	84.821	0.0	RecName: Full=Actin-105
+TRINITY_DN0_c0_g1_i20.p1	Q4YU79	377	376	374	281	75.134	0.0	RecName: Full=Actin-2; AltName: Full=Actin II
+TRINITY_DN0_c0_g1_i20.p1	P23344	377	381	383	307	80.157	0.0	RecName: Full=Actin-2
+TRINITY_DN0_c0_g1_i20.p1	P53499	377	373	369	270	73.171	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P24263	377	367	369	294	79.675	0.0	RecName: Full=Actin, spherule isoform
+TRINITY_DN0_c0_g1_i20.p1	Q54HF0	377	385	391	290	74.169	0.0	RecName: Full=Putative actin-25
+TRINITY_DN0_c0_g1_i20.p1	P45521	377	322	322	276	85.714	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P12432	377	376	377	266	70.557	0.0	RecName: Full=Actin A
+TRINITY_DN0_c0_g1_i20.p1	P12433	377	376	377	263	69.761	0.0	RecName: Full=Actin B
+TRINITY_DN0_c0_g1_i20.p1	P45520	377	376	377	265	70.292	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P53477	377	376	377	260	68.966	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P53468	377	375	373	248	66.488	0.0	RecName: Full=Actin, cytoplasmic; AltName: Full=Actin, macronuclear
+TRINITY_DN0_c0_g1_i20.p1	P55805	377	375	377	246	65.252	0.0	RecName: Full=Actin, cytoplasmic; AltName: Full=Actin, micronuclear
+TRINITY_DN0_c0_g1_i20.p1	P12715	377	375	377	246	65.252	0.0	RecName: Full=Actin, cytoplasmic; AltName: Full=Actin, macronuclear
+TRINITY_DN0_c0_g1_i20.p1	P93738	377	366	367	249	67.847	0.0	PUTATIVE PSEUDOGENE: RecName: Full=Putative actin-9
+TRINITY_DN0_c0_g1_i20.p1	Q92192	377	278	278	257	92.446	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	O00937	377	375	368	243	66.033	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q92193	377	266	266	252	94.737	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P53469	377	375	373	240	64.343	0.0	RecName: Full=Actin, cytoplasmic; AltName: Full=Actin, micronuclear
+TRINITY_DN0_c0_g1_i20.p1	Q55CU2	377	375	372	236	63.441	0.0	RecName: Full=Putative actin-26
+TRINITY_DN0_c0_g1_i20.p1	P45891	377	376	370	239	64.595	0.0	RecName: Full=Actin-like protein 53D
+TRINITY_DN0_c0_g1_i20.p1	P51775	377	375	372	225	60.484	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	P02583	377	357	373	233	62.466	2.60e-179	RecName: Full=Actin, cytoplasmic; AltName: Full=Actin, micronuclear
+TRINITY_DN0_c0_g1_i20.p1	P20360	377	379	379	230	60.686	3.90e-179	RecName: Full=Actin, cytoplasmic
+TRINITY_DN0_c0_g1_i20.p1	P53503	377	357	372	227	61.022	8.98e-175	RecName: Full=Actin, macronuclear
+TRINITY_DN0_c0_g1_i20.p1	P42023	377	385	374	214	57.219	1.90e-160	RecName: Full=Actin-2; AltName: Full=Actin II; AltName: Full=Centractin-like protein
+TRINITY_DN0_c0_g1_i20.p1	Q54I79	377	383	374	207	55.348	2.53e-158	RecName: Full=Centractin; AltName: Full=Actin-related protein A
+TRINITY_DN0_c0_g1_i20.p1	Q54HE9	377	372	369	226	61.247	3.59e-158	RecName: Full=Putative actin-27
+TRINITY_DN0_c0_g1_i20.p1	Q54L54	377	387	377	212	56.233	9.38e-158	RecName: Full=Putative actin-29
+TRINITY_DN0_c0_g1_i20.p1	Q54HE7	377	353	364	227	62.363	3.05e-157	RecName: Full=Putative actin-28
+TRINITY_DN0_c0_g1_i20.p1	P42025	377	376	369	201	54.472	6.94e-156	RecName: Full=Beta-centractin; AltName: Full=Actin-related protein 1B; Short=ARP1B
+TRINITY_DN0_c0_g1_i20.p1	Q8R5C5	377	376	369	200	54.201	3.61e-155	RecName: Full=Beta-centractin; AltName: Full=Actin-related protein 1B; Short=ARP1B
+TRINITY_DN0_c0_g1_i20.p1	A4IFE3	377	376	369	198	53.659	1.94e-154	RecName: Full=Beta-centractin; AltName: Full=Actin-related protein 1B; Short=ARP1B
+TRINITY_DN0_c0_g1_i20.p1	P61162	377	376	382	202	52.880	4.71e-154	RecName: Full=Alpha-centractin; Short=Centractin; AltName: Full=ARP1; AltName: Full=Actin-RPV; AltName: Full=Centrosome-associated actin homolog
+TRINITY_DN0_c0_g1_i20.p1	P38673	377	380	372	207	55.645	2.88e-153	RecName: Full=Actin-like protein; AltName: Full=Centractin
+TRINITY_DN0_c0_g1_i20.p1	P45889	377	376	370	202	54.595	9.01e-152	RecName: Full=Actin-related protein 1; AltName: Full=Actin-like protein 1; AltName: Full=Actin-like protein 87C
+TRINITY_DN0_c0_g1_i20.p1	Q9BYD9	377	372	368	184	50.000	1.63e-141	RecName: Full=Actin-related protein T3; Short=ARP-T3; AltName: Full=Actin-related protein M1
+TRINITY_DN0_c0_g1_i20.p1	P30170	377	195	195	187	95.897	7.25e-140	RecName: Full=Actin-85C
+TRINITY_DN0_c0_g1_i20.p1	Q2TA43	377	377	372	179	48.118	6.23e-137	RecName: Full=Actin-related protein T2; Short=ARP-T2
+TRINITY_DN0_c0_g1_i20.p1	Q9D9L5	377	377	372	187	50.269	3.00e-136	RecName: Full=Actin-related protein T2; Short=ARP-T2; AltName: Full=Actin-related protein M2
+TRINITY_DN0_c0_g1_i20.p1	Q8BXF8	377	369	368	174	47.283	2.30e-134	RecName: Full=Actin-related protein T3; Short=ARP-T3; AltName: Full=Actin-related protein M1
+TRINITY_DN0_c0_g1_i20.p1	Q4R317	377	377	372	181	48.656	3.75e-133	RecName: Full=Actin-related protein T2; Short=ARP-T2
+TRINITY_DN0_c0_g1_i20.p1	P53487	377	388	383	187	48.825	5.94e-133	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q8TDG2	377	376	372	179	48.118	5.98e-132	RecName: Full=Actin-related protein T1; Short=ARP-T1
+TRINITY_DN0_c0_g1_i20.p1	O94630	377	379	371	177	47.709	2.32e-131	RecName: Full=Centractin; AltName: Full=Actin-like protein; AltName: Full=Actin-related protein 1
+TRINITY_DN0_c0_g1_i20.p1	P53489	377	395	385	188	48.831	2.25e-130	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2; AltName: Full=Actin-like protein C
+TRINITY_DN0_c0_g1_i20.p1	Q8TDY3	377	377	372	178	47.849	6.57e-130	RecName: Full=Actin-related protein T2; Short=ARP-T2; AltName: Full=Actin-related protein M2
+TRINITY_DN0_c0_g1_i20.p1	O96621	377	392	375	183	48.800	1.54e-129	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2; AltName: Full=Actin-related protein B
+TRINITY_DN0_c0_g1_i20.p1	Q9D9J3	377	376	372	179	48.118	5.73e-128	RecName: Full=Actin-related protein T1
+TRINITY_DN0_c0_g1_i20.p1	Q7ZTP2	377	394	388	180	46.392	1.42e-127	RecName: Full=Actin-related protein 2-A; AltName: Full=Actin-like protein 2-A
+TRINITY_DN0_c0_g1_i20.p1	Q5BL41	377	394	388	180	46.392	3.66e-127	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q61JZ2	377	393	385	187	48.571	3.99e-127	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	P53488	377	394	381	178	46.719	4.17e-127	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2; AltName: Full=Actin-like protein ACTL
+TRINITY_DN0_c0_g1_i20.p1	Q5XIK1	377	376	372	181	48.656	5.97e-127	RecName: Full=Actin-related protein T1
+TRINITY_DN0_c0_g1_i20.p1	Q7ZXV3	377	394	388	179	46.134	6.52e-127	RecName: Full=Actin-related protein 2-B; AltName: Full=Actin-like protein 2-B
+TRINITY_DN0_c0_g1_i20.p1	Q4R821	377	375	372	174	46.774	8.00e-127	RecName: Full=Actin-related protein T1
+TRINITY_DN0_c0_g1_i20.p1	P61160	377	394	388	179	46.134	8.20e-127	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q5M7U6	377	394	388	179	46.134	9.98e-127	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q9UUJ1	377	390	375	178	47.467	3.84e-126	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q5R4K0	377	394	388	178	45.876	1.32e-125	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q7SXW6	377	394	388	177	45.619	1.50e-125	RecName: Full=Actin-related protein 2-A; AltName: Full=Actin-like protein 2-A
+TRINITY_DN0_c0_g1_i20.p1	Q56A35	377	394	388	176	45.361	1.68e-125	RecName: Full=Actin-related protein 2-B; AltName: Full=Actin-like protein 2-B
+TRINITY_DN0_c0_g1_i20.p1	P45888	377	399	386	180	46.632	1.69e-124	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 14D; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	P45888	377	399	386	180	46.632	1.69e-124	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein 14D; AltName: Full=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	P32381	377	391	377	177	46.950	9.72e-124	RecName: Full=Actin-related protein 2; AltName: Full=Actin-like protein ARP2; Short=Actin-like protein 2
+TRINITY_DN0_c0_g1_i20.p1	P38696	377	384	360	170	47.222	3.14e-123	RecName: Full=Centractin; AltName: Full=Actin-like protein; AltName: Full=Actin-related protein 1
+TRINITY_DN0_c0_g1_i20.p1	Q9LSD6	377	389	374	169	45.187	6.05e-123	RecName: Full=Actin-related protein 2; AltName: Full=Protein WURM
+TRINITY_DN0_c0_g1_i20.p1	A2YUL5	377	389	382	171	44.764	3.64e-120	RecName: Full=Actin-related protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q6Z256	377	389	382	171	44.764	4.43e-120	RecName: Full=Actin-related protein 2
+TRINITY_DN0_c0_g1_i20.p1	Q11212	377	164	164	161	98.171	1.19e-119	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q25379	377	172	172	162	94.186	1.40e-119	RecName: Full=Actin, cytoskeletal 3; AltName: Full=LPC3
+TRINITY_DN0_c0_g1_i20.p1	Q25381	377	172	172	156	90.698	3.70e-115	RecName: Full=Actin, muscle; AltName: Full=LPM
+TRINITY_DN0_c0_g1_i20.p1	Q32KZ2	377	438	374	164	43.850	6.72e-114	RecName: Full=Actin-like protein 7A
+TRINITY_DN0_c0_g1_i20.p1	Q641W9	377	440	374	165	44.118	4.38e-113	RecName: Full=Actin-like protein 7A
+TRINITY_DN0_c0_g1_i20.p1	Q4R6Q3	377	435	374	162	43.316	6.52e-113	RecName: Full=Actin-like protein 7A
+TRINITY_DN0_c0_g1_i20.p1	Q9QY84	377	440	374	164	43.850	1.26e-112	RecName: Full=Actin-like protein 7A; AltName: Full=Actin-like-7-alpha; AltName: Full=Testis-specific actin-2; Short=T-actin-2
+TRINITY_DN0_c0_g1_i20.p1	Q9Y615	377	435	374	162	43.316	2.88e-112	RecName: Full=Actin-like protein 7A; AltName: Full=Actin-like-7-alpha
+TRINITY_DN0_c0_g1_i20.p1	Q2T9W4	377	416	371	161	43.396	2.90e-110	RecName: Full=Actin-like protein 9
+TRINITY_DN0_c0_g1_i20.p1	Q9QY83	377	418	375	167	44.533	4.57e-110	RecName: Full=Actin-like protein 7B; AltName: Full=Actin-like-7-beta; AltName: Full=Testis-specific actin-1; Short=T-actin-1
+TRINITY_DN0_c0_g1_i20.p1	Q4QR76	377	417	375	169	45.067	5.10e-110	RecName: Full=Actin-like protein 7B
+TRINITY_DN0_c0_g1_i20.p1	Q9Y614	377	415	371	162	43.666	1.32e-107	RecName: Full=Actin-like protein 7B; AltName: Full=Actin-like-7-beta
+TRINITY_DN0_c0_g1_i20.p1	Q32L91	377	417	371	158	42.588	1.62e-107	RecName: Full=Actin-like protein 7B
+TRINITY_DN0_c0_g1_i20.p1	Q95JK8	377	415	371	162	43.666	1.20e-106	RecName: Full=Actin-like protein 7B; AltName: Full=Actin-like-7-beta
+TRINITY_DN0_c0_g1_i20.p1	Q8CG27	377	415	372	153	41.129	5.83e-105	RecName: Full=Actin-like protein 9
+TRINITY_DN0_c0_g1_i20.p1	Q8TC94	377	416	369	153	41.463	2.11e-104	RecName: Full=Actin-like protein 9
+TRINITY_DN0_c0_g1_i20.p1	Q25380	377	154	154	141	91.558	4.03e-102	RecName: Full=Actin, cytoskeletal 4; AltName: Full=LPC4
+TRINITY_DN0_c0_g1_i20.p1	Q6AY16	377	411	372	150	40.323	3.78e-101	RecName: Full=Actin-like protein 9
+TRINITY_DN0_c0_g1_i20.p1	D0LWX4	377	377	368	137	37.228	1.41e-96	RecName: Full=Bacterial actin-related protein; Short=BARP
+TRINITY_DN0_c0_g1_i20.p1	D0LWX4	377	377	368	137	37.228	1.41e-96	RecName: Full=Bacterial actin-related protein; Short=BARP
+TRINITY_DN0_c0_g1_i20.p1	P24902	377	161	161	129	80.124	7.19e-96	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q84M92	377	441	439	169	38.497	9.11e-96	RecName: Full=Actin-related protein 4
+TRINITY_DN0_c0_g1_i20.p1	P10982	377	140	137	127	92.701	1.07e-94	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	P86700	377	192	354	175	49.435	8.19e-90	RecName: Full=Actin, muscle; AltName: Full=Alpha-actin
+TRINITY_DN0_c0_g1_i20.p1	Q61WW9	377	426	415	154	37.108	7.41e-89	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	P00544	377	545	134	128	95.522	1.57e-87	RecName: Full=Tyrosine-protein kinase transforming protein Fgr
+TRINITY_DN0_c0_g1_i20.p1	Q9N4I0	377	425	414	151	36.473	5.87e-87	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	Q6ZJW9	377	443	441	162	36.735	2.54e-86	RecName: Full=Actin-related protein 4
+TRINITY_DN0_c0_g1_i20.p1	P10994	377	125	125	111	88.800	4.45e-81	RecName: Full=Actin, alpha skeletal muscle
+TRINITY_DN0_c0_g1_i20.p1	Q4R333	377	429	420	150	35.714	6.83e-81	RecName: Full=Actin-like protein 6A; AltName: Full=BRG1-associated factor 53A; Short=BAF53A
+TRINITY_DN0_c0_g1_i20.p1	O96019	377	429	420	149	35.476	8.84e-81	RecName: Full=Actin-like protein 6A; AltName: Full=53 kDa BRG1-associated factor A; AltName: Full=Actin-related protein Baf53a; AltName: Full=ArpNbeta; AltName: Full=BRG1-associated factor 53A; Short=BAF53A; AltName: Full=INO80 complex subunit K
+TRINITY_DN0_c0_g1_i20.p1	O94805	377	426	417	151	36.211	1.20e-80	RecName: Full=Actin-like protein 6B; AltName: Full=53 kDa BRG1-associated factor B; AltName: Full=Actin-related protein Baf53b; AltName: Full=ArpNalpha; AltName: Full=BRG1-associated factor 53B; Short=BAF53B
+TRINITY_DN0_c0_g1_i20.p1	Q9Z2N8	377	429	420	148	35.238	9.94e-80	RecName: Full=Actin-like protein 6A; AltName: Full=53 kDa BRG1-associated factor A; AltName: Full=Actin-related protein Baf53a; AltName: Full=BRG1-associated factor 53A; Short=BAF53A
+TRINITY_DN0_c0_g1_i20.p1	Q99MR0	377	426	417	149	35.731	1.44e-79	RecName: Full=Actin-like protein 6B; AltName: Full=53 kDa BRG1-associated factor B; AltName: Full=Actin-related protein Baf53b; AltName: Full=ArpN-alpha; Short=ArpNa; AltName: Full=BRG1-associated factor 53B; Short=BAF53B
+TRINITY_DN0_c0_g1_i20.p1	P32392	377	418	413	150	36.320	9.26e-76	RecName: Full=Actin-related protein 3; AltName: Full=Actin-2; AltName: Full=Actin-like protein 3; AltName: Full=Actin-like protein 66B
+TRINITY_DN0_c0_g1_i20.p1	P53490	377	427	422	146	34.597	9.36e-76	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	Q9P1U1	377	418	415	149	35.904	1.00e-74	RecName: Full=Actin-related protein 3B; AltName: Full=ARP3-beta; AltName: Full=Actin-like protein 3B; AltName: Full=Actin-related protein ARP4
+TRINITY_DN0_c0_g1_i20.p1	P42528	377	418	409	137	33.496	1.22e-74	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3; AltName: Full=Actin-related protein C
+TRINITY_DN0_c0_g1_i20.p1	Q641P0	377	418	408	147	36.029	1.30e-74	RecName: Full=Actin-related protein 3B; AltName: Full=ARP3-beta; AltName: Full=Actin-like protein 3B
+TRINITY_DN0_c0_g1_i20.p1	Q99JY9	377	418	417	150	35.971	6.92e-74	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	Q801P7	377	418	417	150	35.971	8.40e-74	RecName: Full=Actin-related protein 3-A
+TRINITY_DN0_c0_g1_i20.p1	P61157	377	418	417	150	35.971	1.24e-73	RecName: Full=Actin-related protein 3; AltName: Full=Actin-2; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	O73723	377	418	417	150	35.971	1.45e-73	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	P47117	377	449	439	156	35.535	2.81e-73	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein ARP3; Short=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	A0A1L8EV45	377	418	417	149	35.731	3.07e-73	RecName: Full=Actin-related protein 3-B
+TRINITY_DN0_c0_g1_i20.p1	A0A1L8EV45	377	418	417	149	35.731	3.07e-73	RecName: Full=Actin-related protein 3-B
+TRINITY_DN0_c0_g1_i20.p1	Q90WD0	377	418	417	148	35.492	3.61e-73	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	Q9SAF1	377	427	412	138	33.495	8.95e-73	RecName: Full=Actin-related protein 3; AltName: Full=Protein DISTORTED TRICHOMES 1
+TRINITY_DN0_c0_g1_i20.p1	P78712	377	439	426	147	34.507	5.64e-72	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	Q6K908	377	428	414	138	33.333	7.19e-72	RecName: Full=Actin-related protein 3
+TRINITY_DN0_c0_g1_i20.p1	P32390	377	427	418	148	35.407	8.64e-70	RecName: Full=Actin-related protein 3; AltName: Full=Actin-like protein 3
+TRINITY_DN0_c0_g1_i20.p1	A2AKE7	377	346	313	109	34.824	9.74e-70	RecName: Full=Actin-like protein 10
+TRINITY_DN0_c0_g1_i20.p1	Q8L4Y5	377	363	377	144	38.196	2.86e-67	RecName: Full=Actin-related protein 7
+TRINITY_DN0_c0_g1_i20.p1	Q9H568	377	366	364	123	33.791	3.08e-65	RecName: Full=Actin-like protein 8; AltName: Full=Cancer/testis antigen 57; Short=CT57
+TRINITY_DN0_c0_g1_i20.p1	A2XMK6	377	360	377	137	36.340	9.24e-64	RecName: Full=Actin-related protein 7
+TRINITY_DN0_c0_g1_i20.p1	Q8LGE3	377	421	421	134	31.829	4.18e-62	RecName: Full=Actin-related protein 6; AltName: Full=Protein EARLY IN SHORT DAYS 1; AltName: Full=Protein SUPPRESSOR OF FRIGIDA 3
+TRINITY_DN0_c0_g1_i20.p1	Q5NBI2	377	429	433	130	30.023	2.77e-61	RecName: Full=Actin-related protein 6
+TRINITY_DN0_c0_g1_i20.p1	Q09849	377	424	432	126	29.167	1.46e-59	RecName: Full=SWI/SNF and RSC complexes subunit arp42; AltName: Full=Actin-related protein 42; AltName: Full=Chromatin structure-remodeling complex subunit arp42
+TRINITY_DN0_c0_g1_i20.p1	Q09849	377	424	432	126	29.167	1.46e-59	RecName: Full=SWI/SNF and RSC complexes subunit arp42; AltName: Full=Actin-related protein 42; AltName: Full=Chromatin structure-remodeling complex subunit arp42
+TRINITY_DN0_c0_g1_i20.p1	Q9P7X7	377	433	437	131	29.977	1.80e-57	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein arp4; Short=Actin-like protein 4; AltName: Full=Altered polarity protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q6C061	377	432	424	125	29.481	4.24e-56	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q39596	377	85	85	82	96.471	2.09e-54	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q7S6X6	377	446	428	120	28.037	1.94e-51	RecName: Full=Actin-related protein 6
+TRINITY_DN0_c0_g1_i20.p1	Q5AW89	377	472	466	134	28.755	5.87e-50	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein arp4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q4P2E8	377	534	365	119	32.603	1.83e-49	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q6C982	377	387	387	111	28.682	5.91e-49	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	P45890	377	398	398	104	26.131	1.17e-47	RecName: Full=Actin-related protein 6; Short=dArp6; AltName: Full=Actin-like protein 13E
+TRINITY_DN0_c0_g1_i20.p1	Q4IPI4	377	471	473	130	27.484	1.38e-47	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q9DEE9	377	396	402	106	26.368	9.09e-47	RecName: Full=Actin-related protein 6; Short=gArp6; AltName: Full=gARPX
+TRINITY_DN0_c0_g1_i20.p1	Q9GZN1	377	396	402	103	25.622	2.54e-46	RecName: Full=Actin-related protein 6; Short=hArp6; AltName: Full=hARPX
+TRINITY_DN0_c0_g1_i20.p1	Q5JWF8	377	245	243	81	33.333	4.70e-46	RecName: Full=Actin-like protein 10
+TRINITY_DN0_c0_g1_i20.p1	Q9D864	377	396	402	103	25.622	7.70e-46	RecName: Full=Actin-related protein 6; Short=mArp6
+TRINITY_DN0_c0_g1_i20.p1	Q4WHA3	377	466	463	127	27.430	2.89e-45	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein arp4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q7SHR0	377	469	459	125	27.233	9.80e-43	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q4W9M3	377	468	448	120	26.786	5.60e-42	RecName: Full=Actin-like protein arp6
+TRINITY_DN0_c0_g1_i20.p1	Q7XR80	377	484	308	97	31.494	1.34e-40	RecName: Full=Actin-related protein 8; AltName: Full=F-box protein ARP8
+TRINITY_DN0_c0_g1_i20.p1	Q5AXH1	377	479	458	118	25.764	2.38e-40	RecName: Full=Actin-like protein arp6
+TRINITY_DN0_c0_g1_i20.p1	O94241	377	401	405	111	27.407	1.46e-39	RecName: Full=Actin-like protein arp6
+TRINITY_DN0_c0_g1_i20.p1	Q09443	377	418	397	103	25.945	2.09e-35	RecName: Full=Actin-like protein C08B11.6
+TRINITY_DN0_c0_g1_i20.p1	Q5AC48	377	468	457	104	22.757	2.68e-34	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q5AC48	377	468	457	104	22.757	2.68e-34	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	P0CM05	377	490	420	108	25.714	4.09e-34	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	Q9FKT0	377	471	374	99	26.471	6.62e-34	RecName: Full=Actin-related protein 8; AltName: Full=F-box protein ARP8
+TRINITY_DN0_c0_g1_i20.p1	Q9QZB7	377	417	394	102	25.888	1.88e-33	RecName: Full=Actin-related protein 10; AltName: Full=Actin-related protein 11
+TRINITY_DN0_c0_g1_i20.p1	Q9NZ32	377	417	394	101	25.635	3.63e-33	RecName: Full=Actin-related protein 10; AltName: Full=Actin-related protein 11; Short=hARP11
+TRINITY_DN0_c0_g1_i20.p1	Q3ZBD2	377	417	395	102	25.823	2.53e-32	RecName: Full=Actin-related protein 10
+TRINITY_DN0_c0_g1_i20.p1	Q6BML9	377	409	413	100	24.213	1.31e-27	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	P85911	377	45	45	44	97.778	2.82e-27	RecName: Full=Actin-1
+TRINITY_DN0_c0_g1_i20.p1	Q6CJF4	377	415	414	103	24.879	4.59e-27	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	Q9Y7X8	377	721	234	65	27.778	7.11e-27	RecName: Full=Actin-like protein arp5
+TRINITY_DN0_c0_g1_i20.p1	Q9Y7X8	377	721	118	31	26.271	4.26e-11	RecName: Full=Actin-like protein arp5
+TRINITY_DN0_c0_g1_i20.p1	Q9C9B2	377	145	141	57	40.426	3.88e-26	RecName: Full=Actin-related protein 4A; AltName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q9C0K3	377	210	193	70	36.269	1.01e-25	RecName: Full=Actin-related protein 3C; AltName: Full=Actin-related protein 11; Flags: Precursor
+TRINITY_DN0_c0_g1_i20.p1	Q6FKE7	377	421	417	104	24.940	1.14e-25	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	Q940Z2	377	724	235	70	29.787	2.48e-25	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q940Z2	377	724	122	37	30.328	3.22e-12	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q17GZ9	377	655	261	66	25.287	2.80e-22	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q54KZ7	377	490	272	65	23.897	4.48e-22	RecName: Full=Actin-related protein 6
+TRINITY_DN0_c0_g1_i20.p1	Q54KZ7	377	490	130	50	38.462	2.88e-21	RecName: Full=Actin-related protein 6
+TRINITY_DN0_c0_g1_i20.p1	P80428	377	489	289	76	26.298	1.63e-21	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	P80428	377	489	146	54	36.986	1.82e-20	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q754G5	377	479	316	78	24.684	8.12e-21	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q754G5	377	479	100	45	45.000	7.66e-20	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q5AP59	377	446	447	108	24.161	1.14e-20	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	Q6FJV8	377	493	100	47	47.000	1.80e-20	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q6FJV8	377	493	305	74	24.262	2.07e-16	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q6CSB9	377	520	109	46	42.202	2.55e-20	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q6CSB9	377	520	293	74	25.256	2.24e-19	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	P53946	377	755	239	60	25.105	4.21e-20	RecName: Full=Actin-related protein 5; AltName: Full=Actin-like protein ARP5
+TRINITY_DN0_c0_g1_i20.p1	Q54E71	377	684	226	64	28.319	5.73e-20	RecName: Full=Actin-related protein 5; AltName: Full=Actin-related protein E
+TRINITY_DN0_c0_g1_i20.p1	Q54E71	377	684	123	38	30.894	1.13e-11	RecName: Full=Actin-related protein 5; AltName: Full=Actin-related protein E
+TRINITY_DN0_c0_g1_i20.p1	Q5ZJA4	377	611	236	69	29.237	3.63e-19	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q5ZJA4	377	611	152	41	26.974	2.23e-14	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q9VEC3	377	648	244	61	25.000	1.22e-18	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q293V2	377	651	245	59	24.082	1.31e-17	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q6BXN0	377	492	311	68	21.865	2.52e-17	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q6BXN0	377	492	128	43	33.594	2.96e-16	RecName: Full=Actin-related protein 4; AltName: Full=Actin-like protein ARP4; Short=Actin-like protein 4
+TRINITY_DN0_c0_g1_i20.p1	Q9H9F9	377	607	143	46	32.168	1.31e-16	RecName: Full=Actin-related protein 5; Short=hARP5; AltName: Full=Sarcoma antigen NY-SAR-16
+TRINITY_DN0_c0_g1_i20.p1	Q9H9F9	377	607	235	64	27.234	1.80e-14	RecName: Full=Actin-related protein 5; Short=hARP5; AltName: Full=Sarcoma antigen NY-SAR-16
+TRINITY_DN0_c0_g1_i20.p1	Q12509	377	438	434	97	22.350	1.57e-16	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	Q24733	377	33	32	31	96.875	3.33e-15	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i20.p1	Q80US4	377	605	235	64	27.234	4.11e-15	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q80US4	377	605	129	40	31.008	2.58e-14	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q80US4	377	605	235	64	27.234	4.11e-15	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q80US4	377	605	129	40	31.008	2.58e-14	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q12406	377	477	185	47	25.405	5.51e-14	RecName: Full=Actin-related protein 7; AltName: Full=Actin-like protein ARP7; AltName: Full=Chromatin structure-remodeling complex protein ARP7; AltName: Full=SWI/SNF complex component ARP7
+TRINITY_DN0_c0_g1_i20.p1	Q74ZV8	377	410	404	83	20.545	2.17e-13	RecName: Full=Actin-like protein ARP6
+TRINITY_DN0_c0_g1_i20.p1	A2WKK5	377	575	127	40	31.496	2.49e-13	RecName: Full=Actin-related protein 5
+TRINITY_DN0_c0_g1_i20.p1	Q9UTQ7	377	523	149	45	30.201	4.47e-11	RecName: Full=SWI/SNF and RSC complexes subunit arp9; AltName: Full=Actin-like protein arp9; AltName: Full=Actin-related protein 9; AltName: Full=Chromatin structure-remodeling complex subunit arp9
+TRINITY_DN0_c0_g1_i3.p1	P53472	396	376	376	364	96.809	0.0	RecName: Full=Actin, cytoskeletal 1A; AltName: Full=Actin, cytoskeletal IA; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	Q964E3	396	376	376	363	96.543	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P12716	396	376	376	362	96.277	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	Q964E0	396	376	376	362	96.277	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	Q964D9	396	376	376	362	96.277	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	Q964E1	396	376	376	361	96.011	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	Q964E2	396	376	376	362	96.277	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P69004	396	376	376	364	96.809	0.0	RecName: Full=Actin-15B; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P92179	396	376	376	362	96.277	0.0	RecName: Full=Actin, cytoplasmic; Contains: RecName: Full=Actin, cytoplasmic, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P10984	396	376	376	361	96.011	0.0	RecName: Full=Actin-2; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P17126	396	376	376	360	95.745	0.0	RecName: Full=Actin, non-muscle 6.2
+TRINITY_DN0_c0_g1_i3.p1	P0DM41	396	376	376	360	95.745	0.0	RecName: Full=Actin-1; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P0DM41	396	376	376	360	95.745	0.0	RecName: Full=Actin-1; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P53473	396	376	376	363	96.543	0.0	RecName: Full=Actin, cytoskeletal 1B; AltName: Full=Actin, cytoskeletal IB; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P15475	396	376	376	362	96.277	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta actin
+TRINITY_DN0_c0_g1_i3.p1	P41112	396	376	376	360	95.745	0.0	RecName: Full=Actin-1/2
+TRINITY_DN0_c0_g1_i3.p1	P41113	396	376	376	358	95.213	0.0	RecName: Full=Actin-3
+TRINITY_DN0_c0_g1_i3.p1	P10986	396	376	376	359	95.479	0.0	RecName: Full=Actin-4; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P92176	396	376	376	361	96.011	0.0	RecName: Full=Actin-2
+TRINITY_DN0_c0_g1_i3.p1	Q6NVA9	396	375	374	361	96.524	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P53505	396	376	376	361	96.011	0.0	RecName: Full=Actin, cytoplasmic type 5
+TRINITY_DN0_c0_g1_i3.p1	P79818	396	375	374	361	96.524	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; AltName: Full=OlCA1; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P10990	396	376	376	363	96.543	0.0	RecName: Full=Actin-15A; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	O17320	396	376	376	357	94.947	0.0	RecName: Full=Actin
+TRINITY_DN0_c0_g1_i3.p1	P53478	396	376	376	360	95.745	0.0	RecName: Full=Actin, cytoplasmic type 5
+TRINITY_DN0_c0_g1_i3.p1	O93400	396	375	374	360	96.257	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; AltName: Full=Cytoplasmic beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P60711	396	375	374	360	96.257	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P53465	396	376	376	360	95.745	0.0	RecName: Full=Actin, cytoskeletal 1; AltName: Full=LPC1; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P69002	396	376	376	362	96.277	0.0	RecName: Full=Actin CyI, cytoplasmic; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P30163	396	376	376	359	95.479	0.0	RecName: Full=Actin-2; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P18603	396	376	376	359	95.479	0.0	RecName: Full=Actin, clone 403; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P48975	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P53485	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 2; AltName: Full=Beta-actin B; Contains: RecName: Full=Actin, cytoplasmic 2, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	Q26065	396	376	376	359	95.479	0.0	RecName: Full=Actin, adductor muscle; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P83750	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	Q8JJB8	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 2; AltName: Full=Gamma-actin; Contains: RecName: Full=Actin, cytoplasmic 2, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P41340	396	376	376	358	95.213	0.0	RecName: Full=Actin-3; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P53461	396	376	376	359	95.479	0.0	RecName: Full=Actin, nonmuscle; Contains: RecName: Full=Actin, nonmuscle, intermediate form
+TRINITY_DN0_c0_g1_i3.p1	O42161	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	Q91ZK5	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	Q07903	396	376	376	361	96.011	0.0	RecName: Full=Actin, cytoskeletal 2A; AltName: Full=Actin, cytoskeletal IIA; Contains: RecName: Full=Actin, cytoskeletal 2A, intermediate form; Flags: Precursor
+TRINITY_DN0_c0_g1_i3.p1	P68142	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin A; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	Q5JAK2	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 2; AltName: Full=Cytoplasmic actin type 5; AltName: Full=Gamma-actin; Contains: RecName: Full=Actin, cytoplasmic 2, N-terminally processed
+TRINITY_DN0_c0_g1_i3.p1	P29751	396	375	374	359	95.989	0.0	RecName: Full=Actin, cytoplasmic 1; AltName: Full=Beta-actin; Contains: RecName: Full=Actin, cytoplasmic 1, N-terminally processed
